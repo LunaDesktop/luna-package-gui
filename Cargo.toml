@@ -1,6 +1,6 @@
 [package]
 name = "luna-package-gui"
-version = "0.1.0"
+version = "0.5.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 rust-version = "1.80"
@@ -15,9 +15,9 @@ name = "luna-package-gui"
 path = "src/main.rs"
 
 [dependencies]
-luna-package = { git = "https://github.com/LunaDesktop/luna-package.git", package = "luna-package", version = "0.1.0" }
-libluna = { git = "https://github.com/LunaDesktop/libLuna.git", package = "libluna", version = "0.1.0" }
-libluna-i18n = { git = "https://github.com/LunaDesktop/luna-i18n.git", package = "luna-i18n", version = "0.0.9" }
+luna-package = { git = "https://github.com/LunaDesktop/luna-package.git", package = "luna-package", version = "0.5.0" }
+libluna = { git = "https://github.com/LunaDesktop/libLuna.git", package = "libluna", version = "0.5.0" }
+libluna-i18n = { git = "https://github.com/LunaDesktop/luna-i18n.git", package = "luna-i18n", version = "0.5.0" }
 
 [profile.dev.package."*"]
 opt-level = 2
